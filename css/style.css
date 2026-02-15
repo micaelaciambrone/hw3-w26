@@ -103,7 +103,7 @@ nav a:focus{
 
 /* Add your media query here */
 
-@media screen and (min-width: 700px){
+@media screen and (min-width: 825px){
 
 
   /* Step 10: Write the selector/rule property to style the nav element */
